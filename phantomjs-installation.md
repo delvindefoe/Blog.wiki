@@ -27,7 +27,7 @@ Here are the steps for doing so.
 
     `sudo tar xjf phantomjs-2.1.1-linux-x86_64.tar.bz2`
 
-5. Create symbolic links to the executable application.
+5. Create [symbolic links](https://en.wikipedia.org/wiki/Symbolic_link) to the executable application.
 
     ```
     sudo ln -s /usr/local/share/phantomjs-2.1.1-linux-x86_64/bin/phantomjs /usr/local/share/phantomjs
@@ -45,5 +45,4 @@ Here are the steps for doing so.
 
 
 This blog was inspired by [this work](https://sonnguyen.ws/install-nodejs-phantomjs-casperjs-ubuntu-14-04/).
-
 
