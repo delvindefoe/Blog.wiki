@@ -2,7 +2,9 @@
 
 As blogs are created, this page will be updated to point you to them.
 
-Just stay tuned.
+### PhantomJS Installation
+
+[Install this headless webkit](https://github.com/delvindefoe/Blog/wiki/phantomjs-installation) to facilitate JavaScript functional testing.
 
 
 
