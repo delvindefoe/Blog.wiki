@@ -1,4 +1,4 @@
-# Hosting multiple web apps with nginx
+## Hosting multiple web apps with nginx
 
 According to a blog on the [nginx website](https://www.nginx.com/blog/tuning-nginx/), nginx is a high-performance load balancer, cache, and web server, which has found growing usage. With nginx, we can use a server with a single public IP address to host multiple web applications, each with its own port number and/or private IP address, e.g., `http://my.domain.com`, `http://my.other.domain.com`, `http://localhost:5000`, `http://localhost:9999`.
 
