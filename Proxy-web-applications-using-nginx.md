@@ -195,7 +195,7 @@ Note the change in the `location /api` block.  This rewrite command uses a simpl
 Saving the config file and restarting nginx should cause everything to work as expected. 
 
 
-### Setting Up SSL
+## Setting Up SSL
 
 In a live environment, you may want to configure [SSL](https://www.digicert.com/ssl.htm) to protect sensitive information.  There are several Certificate Authorities (CAs) that you can use to issue you a certificate.  Or you can choose to [create a self-signed certificate](https://www.digitalocean.com/community/tutorials/how-to-create-a-ssl-certificate-on-nginx-for-ubuntu-12-04). Note that your browser will warn you that the self-signed certificate is not trusted.  It is OK to use self-signed certificates for local testing. This is exactly what we will do.
 
@@ -224,7 +224,7 @@ server {
 
 Now if you access `https://localhost` your SSL setup should work. Be sure you are accessing the certificate file and private key correctly. You will need to know where these are stored so you can access them correctly.
 
-#### Ensuring that all paths are secure
+### Ensuring that all paths are secure
 
 The last thing that we need to do is ensure that all requests are protected.  To do so, we need to rewrite all `http` requests to `https` while maintaining `sub-domains`.  This can be done by configuring another `server` block like this:
 
