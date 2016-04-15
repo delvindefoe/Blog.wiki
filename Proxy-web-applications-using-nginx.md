@@ -163,7 +163,7 @@ server {
 }
 ```
 
-You will notice that We have not changed the port number on which the nginx server listens, that is, on port number 80. We have, however, added two `location` blocks. Each `location` block tells nginx what to do when it receives requests. Inside the `location` blocks we use `proxy_pass` tell nginx to forward requests to the server listening on the indicated port number. In our case, `location /` instructs nginx to forward requests to `http://localhost:5000`--the AngularJS front-end application and `location /api` instructs nginx to forward requests to `http://localhost:5001`--the backend API application server.
+You will notice that We have not changed the port number on which the nginx server listens, that is, on port number 80. We have, however, added two `location` blocks. Each `location` block tells nginx what to do when it receives requests. Inside the `location` blocks we use `proxy_pass` to tell nginx to forward requests to the server listening on the indicated port number. In our case, `location /` instructs nginx to forward requests to `http://localhost:5000`--the AngularJS front-end application and `location /api` instructs nginx to forward requests to `http://localhost:5001`--the backend API application server.
 
 After making these changes, save the config file, start both the AngularJS and backend API applications, and restart nginx.
 
