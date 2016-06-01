@@ -8,8 +8,10 @@ As part of the setup instruction, it is important that you configure your instal
 
 1.    Launch VS Code.
 2.    Open the VS Code **Command Palette** by typing the fallowing key combinations from your keyboard.
+
         - Command + Shift + P (if you are using a Mac)
         - Control + Shift + P (on Windows or LINUX)
-3.    Type `shell command` in the **Command Palette** to find the **Shell Command: Install 'code' command in PATH** command. You should see something that looks like ![setup vs code launcher](http://code.visualstudio.com/images/setup_shell-command.png)
+
+3.    Type `shell command` in the **Command Palette** to find the **Shell Command: Install 'code' command in PATH** command. You should see something that looks like this. ![setup vs code launcher](http://code.visualstudio.com/images/setup_shell-command.png)
 4.    Execute that command, then restart your terminal or command prompt (or you can open up new ones).
 5.    From the terminal or command prompt, navigate to a folder of your choice and enter the command `code .`, then press ENTER to fire-up VS Code from that folder and begin editing files in that location.  
