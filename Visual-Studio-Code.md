@@ -1,0 +1,1 @@
+Visual Studion Code, or vscode, as it is often called, is a relatively new lightweight editor that provides tooling support for HTML, CSS, Javascript, TypeScript, Python, and many more programming languages. Some of these languages are supported by default, and others, via plugin (or extension) installation.
