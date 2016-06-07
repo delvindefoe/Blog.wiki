@@ -29,7 +29,7 @@ As part of the setup instructions, it is important that you configure your insta
 
 ### Setting up Python on your machine
 
-Be sure you have [Python 3.4](https://www.python.org/) installed on your machine.  If not, download and install it on your machine, using the default options. You can verify that Python is added to your ** PATH** environment variable by typing `python` (in Windows) OR `python3` (on OS X or LINUX) at a terminal or command prompt. That should print some information to the console including the version of Python and a prompt to an interactive shell from which you can enter Python code.
+Be sure you have [Python 3.4](https://www.python.org/downloads/release/python-344/) installed on your machine.  If not, download and install it on your machine, using the default options. You can verify that Python is added to your ** PATH** environment variable by typing `python` (in Windows) OR `python3` (on OS X or LINUX) at a terminal or command prompt. That should print some information to the console including the version of Python and a prompt to an interactive shell from which you can enter Python code.
 
 If you do not see this information, you need to add Python to your **PATH** environment variable. 
 
