@@ -29,9 +29,9 @@ As part of the setup instructions, it is important that you configure your insta
 
 ### Setting up Python on your machine
 
-Be sure you have [Python 3.4](https://www.python.org/downloads/release/python-344/) installed on your machine.  If not, download and install it on your machine, using the default options. You can verify that Python is added to your ** PATH** environment variable by typing `py -3.4` (in Windows) OR `python3` (on OS X or LINUX) at a terminal or command prompt. That should print some information to the console including the version of Python and a prompt to an interactive shell from which you can enter Python code.
+Be sure you have [Python 3.4](https://www.python.org/downloads/release/python-344/) installed on your machine.  If not, download and install it on your machine, using the default options. You can verify that Python is added to your `PATH` environment variable by typing `py -3.4` (in Windows) OR `python3` (on OS X or LINUX) at a terminal or command prompt. That should print some information to the console including the version of Python and a prompt to an interactive shell from which you can enter Python code.
 
-If you do not see this information, you need to add Python to your **PATH** environment variable. 
+If you do not see this information, you need to add Python to your `PATH` environment variable. 
 
 -    This entails determining where Python is installed on your machine. If you do not know to do this, you can run a python script with the code below and it will print the information that you need.  
 ``` 
@@ -39,7 +39,7 @@ import sys
 print(sys.executable)
 print(sys.exec_prefix)
 ```
--    In Windows you can follow [these instructions](https://www.java.com/en/download/help/path.xml) to add the Python installation directory to your system **PATH**. You can instead opt for using `py -3.4` OR just `py` if 3.4 is you only installed version of Python. You should not need to update your path in OS X or LINUX.
+-    In Windows you can follow [these instructions](https://www.java.com/en/download/help/path.xml) to add the Python installation directory to your system `PATH`. You can instead opt for using `py -3.4` OR just `py` if 3.4 is your only installed version of Python. You should not need to update your path in OS X or LINUX.
 
 ### Configuring VS Code to work with Python
 
