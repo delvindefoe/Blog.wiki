@@ -29,7 +29,7 @@ As part of the setup instructions, it is important that you configure your insta
 
 ### Setting up Python on your machine
 
-Be sure you have [Python 3.4](https://www.python.org/downloads/release/python-344/) installed on your machine.  If not, download and install it on your machine, using the default options. You can verify that Python is added to your ** PATH** environment variable by typing `python` (in Windows) OR `python3` (on OS X or LINUX) at a terminal or command prompt. That should print some information to the console including the version of Python and a prompt to an interactive shell from which you can enter Python code.
+Be sure you have [Python 3.4](https://www.python.org/downloads/release/python-344/) installed on your machine.  If not, download and install it on your machine, using the default options. You can verify that Python is added to your ** PATH** environment variable by typing `py -3.4` (in Windows) OR `python3` (on OS X or LINUX) at a terminal or command prompt. That should print some information to the console including the version of Python and a prompt to an interactive shell from which you can enter Python code.
 
 If you do not see this information, you need to add Python to your **PATH** environment variable. 
 
@@ -39,7 +39,7 @@ import sys
 print(sys.executable)
 print(sys.exec_prefix)
 ```
--    In Windows you can follow [these instructions](https://www.java.com/en/download/help/path.xml) to add the Python installation directory to your system **PATH**. You should not need to update your path in OS X or LINUX.
+-    In Windows you can follow [these instructions](https://www.java.com/en/download/help/path.xml) to add the Python installation directory to your system **PATH**. You can instead opt for using `py -3.4` OR just `py` if 3.4 is you only installed version of Python. You should not need to update your path in OS X or LINUX.
 
 ### Configuring VS Code to work with Python
 
@@ -49,7 +49,7 @@ VS Code provides some rudimentary support for Python. However, to maximize your 
 
 ![Don Jayamanne's Python extension](http://mahugh.com/wp-content/uploads/2016/04/PythonExtension.png)  
 
-2.    Next, you configure the full path to your Python interpreter.  You have the option to do so at the **user** level or at the **workspace** level. See [Doug's World](http://mahugh.com/2016/04/27/python-and-vs-code/) for more detailed information regarding this. To configure the python path at the user level, open up the **Command Palette**, and enter **User Settings**. A user setting file that overwrites the default one will open.  enter 
+2.    Next, you configure the full path to your Python interpreter. **It should be noted that this step is optional**. You have the option to do so at the **user** level or at the **workspace** level. See [Doug's World](http://mahugh.com/2016/04/27/python-and-vs-code/) for more detailed information regarding this. To configure the python path at the user level, open up the **Command Palette**, and enter **User Settings**. A user setting file that overwrites the default one will open.  enter 
 
 ```
 {
@@ -74,6 +74,17 @@ To configure a task in VS Code, press **Control + Shift + P** OR **Command + Shi
 }
 ```
 
+If the above does not work in Windows, use the the following instead.
+
+```
+{
+    "version": "0.1.0",
+    "command": "py",
+    "isShellCommand": true,
+    "args": ["-3.4", "${file}"],
+    "showOutput": "always"
+}
+```
 ## Conclusion
 
 Visual Studio Code is a lightweight, cross-platform editor from Microsoft that is in the same family as Atom, Brackets, Sublime, etc. It provides basic support for Python programming, but it lacks a built-in way to execute a Python program. However, this is easily solved by installing the right extension and creating a custom build task. 
