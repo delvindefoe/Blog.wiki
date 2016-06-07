@@ -43,7 +43,7 @@ print(sys.exec_prefix)
 
 ### Configuring VS Code to work with Python
 
-VS Code provides some rudimentary support for Python. However, to maximize your Python productivity you should install [Don Jayamanne’s Python extension](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python). This will give you access to Python-aware Intellisense, auto-completion, hover tooltips to view function and method signatures, linting, code formatting, snippets, and more.  
+VS Code provides some rudimentary support for Python. However, to maximize your Python productivity you should install [Don Jayamanne’s Python extension](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python). This will give you access to features like Python-aware Intellisense, auto-completion, hover tooltips to view function and method signatures, linting, code formatting, snippets, and more.  
 
 1.    You install the extension by launching VS Code, opening up the **Command Palette** (Command + Shift + P OR Control + Shift + P) and entering `ext install ` in the palette and press ENTER. Type `python` to see a list of Python extensions. Be sure to choose the right one.
 
