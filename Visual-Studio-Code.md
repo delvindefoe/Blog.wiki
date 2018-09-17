@@ -20,7 +20,7 @@ As part of the setup instructions, it is important that you configure your insta
 
 3.    Type `shell command` in the **Command Palette** to find the **Shell Command: Install 'code' command in PATH** command. You should see something that looks like this. 
 
-    ![setup vs code launcher](http://code.visualstudio.com/images/setup_shell-command.png)
+    ![setup vs code launcher](https://code.visualstudio.com/assets/docs/setup/mac/shell-command.png)
 
 4.    Execute that command, then open a terminal or command prompt so that the new `PATH` variable can take effect.
 5.    From the terminal or command prompt, navigate to a folder of your choice and enter the command `code .`, then press ENTER to fire-up VS Code from that folder and begin editing files in that location.  
