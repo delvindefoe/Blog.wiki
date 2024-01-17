@@ -1,6 +1,10 @@
-# Welcome to the Delvin Defoe's Blog-o-sphere!
+# Welcome to the Delvin Defoe's Blog-o-sphere
 
 As blogs are created, this page will be updated to point you to them.
+
+## Invoking Lambda Functions
+
+[Trigger Lambda Function with DynamoDB Stream](https://github.com/delvindefoe/Blog/wiki/trigger-lambda-with-dynamodb-stream)
 
 ## PhantomJS Installation
 
